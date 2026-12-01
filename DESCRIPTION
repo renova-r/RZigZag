@@ -1,11 +1,11 @@
 Package: RZigZag
 Type: Package
 Title: Zig-Zag Sampler
-Version: 0.2.1
-Date: 2019-07-20
-Author: Joris Bierkens
+Version: 0.2.1.9001
+Authors@R: person("Joris", "Bierkens", role = c("aut", "cre"), email = "j.bierkens@vu.nl")
 Maintainer: Joris Bierkens <j.bierkens@vu.nl>
-Description: Implements the Zig-Zag algorithm (Bierkens, Fearnhead, Roberts, 2016) <arXiv:1607.03188> applied and Bouncy Particle Sampler <arXiv:1510.02451> for a Gaussian target and Student distribution.
+Description: Implements the Zig-Zag algorithm (Bierkens, Fearnhead, Roberts, 2016) <doi:10.48550/arXiv.1607.03188> applied and Bouncy Particle Sampler <doi:10.48550/arXiv.1510.02451> for a Gaussian target and Student distribution.
+    Compatibility updates by Renova.
 License: GPL (>= 2)
 Imports: Rcpp (>= 0.12.3)
 LinkingTo: Rcpp, RcppEigen

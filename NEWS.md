@@ -1,3 +1,8 @@
+# RZigZag 0.2.1.9001
+
+- Updates the DESCRIPTION metadata fields `Author`, `Authors@R`, `Date`, `Description`.
+- Updates R help formatting and links in `man/ZigZagLogistic.Rd`.
+
 
 # RZigZag 0.2.0
 * general refactoring which is unfortunately not downwards compatible

@@ -8,9 +8,9 @@ ZigZagLogistic(dataX, dataY, n_iter = -1L, finalTime = -1,
   x0 = numeric(0), v0 = numeric(0), cv = FALSE)
 }
 \arguments{
-\item{dataX}{Design matrix containing observations of the independent variables x. The i-th row represents the i-th observation with components x_{i,1}, ..., x_{i,d}.}
+\item{dataX}{Design matrix containing observations of the independent variables x. The i-th row represents the i-th observation with components x_\{i,1\}, ..., x_\{i,d\}.}
 
-\item{dataY}{Vector of length n containing {0, 1}-valued observations of the dependent variable y.}
+\item{dataY}{Vector of length n containing \{0, 1\}-valued observations of the dependent variable y.}
 
 \item{n_iter}{Number of algorithm iterations; will result in the equivalent amount of skeleton points in Gaussian case because no rejections are needed.}
 
